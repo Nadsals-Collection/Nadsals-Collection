@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse clothing, shoes and bags at Nadsals Collection.">
+  <title>Shop | Nadsals Collection</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little something for your everyday style · Welcome to Nadsals</div>
+  <header class="site-header">
+    <a class="brand" href="index.html">nadsals <span>collection</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="shop.html">Shop</a>
+      <a href="index.html#about">Our story</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="shop-intro">
+      <p class="eyebrow">THE NADSALS EDIT</p>
+      <h1>Pieces you'll<br><em>reach for often.</em></h1>
+      <p>Take your time and find something you love. Browse our picks below.</p>
+    </section>
+
+    <section class="shop-content section-pad">
+      <div class="shop-toolbar">
+        <p><strong>Our collection</strong> <span class="muted">· 6 pieces</span></p>
+        <label class="filter-label" for="categoryFilter">Show:
+          <select id="categoryFilter">
+            <option value="all">Everything</option>
+            <option value="clothing">Clothing</option>
+            <option value="shoes">Shoes</option>
+            <option value="bags">Bags & accessories</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="clothing" id="clothing">
+          <div class="product-photo"><img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=700&q=80" alt="Neutral-toned women's outfit on a clothing rack"><span class="product-tag">Clothing</span></div>
+          <div class="product-info"><div><h2>Everyday co-ord</h2><p>Easy to style, easy to wear.</p></div><strong>GH₵ 280</strong></div>
+        </article>
+        <article class="product-card" data-category="clothing">
+          <div class="product-photo"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80" alt="A neatly styled women's jacket"><span class="product-tag">Clothing</span></div>
+          <div class="product-info"><div><h2>Classic outer layer</h2><p>A simple finishing touch.</p></div><strong>GH₵ 320</strong></div>
+        </article>
+        <article class="product-card" data-category="shoes" id="shoes">
+          <div class="product-photo"><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=80" alt="A pair of elegant women's shoes"><span class="product-tag">Shoes</span></div>
+          <div class="product-info"><div><h2>Everyday heels</h2><p>For plans big and small.</p></div><strong>GH₵ 250</strong></div>
+        </article>
+        <article class="product-card" data-category="shoes">
+          <div class="product-photo"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80" alt="A pair of casual trainers"><span class="product-tag">Shoes</span></div>
+          <div class="product-info"><div><h2>Weekend trainers</h2><p>Comfort for busy days.</p></div><strong>GH₵ 300</strong></div>
+        </article>
+        <article class="product-card" data-category="bags" id="bags">
+          <div class="product-photo"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80" alt="A structured neutral handbag"><span class="product-tag">Bags</span></div>
+          <div class="product-info"><div><h2>Mini shoulder bag</h2><p>Small bag, lovely details.</p></div><strong>GH₵ 190</strong></div>
+        </article>
+        <article class="product-card" data-category="bags">
+          <div class="product-photo"><img src="https://images.unsplash.com/photo-1612902456551-333ac5afa26e?auto=format&fit=crop&w=700&q=80" alt="A fashionable everyday handbag"><span class="product-tag">Bags & accessories</span></div>
+          <div class="product-info"><div><h2>Everyday tote</h2><p>Room for your essentials.</p></div><strong>GH₵ 220</strong></div>
+        </article>
+      </div>
+      <p class="shop-note">Please contact us to confirm sizes, colours and availability. Product names, prices and photos on this demo site are sample content.</p>
+    </section>
+
+    <section class="shop-callout">
+      <p class="eyebrow">FOUND SOMETHING YOU LIKE?</p>
+      <h2>We're happy to help.</h2>
+      <a class="button button-dark" href="index.html#contact">Get in touch <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html">nadsals <span>collection</span></a>
+    <p>Everyday pieces, picked with care.</p>
+    <p>© 2026 Nadsals Collection</p>
+  </footer>
+</body>
+</html>
